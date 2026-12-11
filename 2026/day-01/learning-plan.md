@@ -28,5 +28,4 @@
   CI/CD pipelines, 
   Kubernetes(orchastration)
   
-## I have Allocated a weekly time budget 1–2.5 hours per day on weekdays, 4-6 hours weekends accept live class.
 ## Be honest and realistic; consistency matters more than perfection
